@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Aban Syabana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Aban<span>.dev</span></div>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#hobi">Hobi</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button id="themeToggle" class="btn-outline" type="button">🌙 Gelap</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="badge">Siswa SMKN Manonjaya</p>
+        <h1>Halo, saya <span>Aban Syabana</span></h1>
+        <p class="subtitle">
+          Pelajar yang sedang belajar membuat website menggunakan HTML, CSS, dan JavaScript.
+          Cita-cita saya adalah menjadi orang sukses yang bermanfaat bagi banyak orang.
+        </p>
+        <div class="hero-actions">
+          <button id="btnMotivasi" class="btn-primary" type="button">Lihat Kutipan Motivasi</button>
+          <a href="#kontak" class="btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">AS</div>
+        <h3>Aban Syabana</h3>
+        <p>SMKN Manonjaya</p>
+        <p class="goal">Target: Jadi Orang Sukses</p>
+      </div>
+    </section>
+
+    <section id="tentang" class="card">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya adalah siswa di <strong>SMKN Manonjaya</strong> yang tertarik pada dunia teknologi
+        dan pengembangan web. Website profil ini dibuat sebagai bagian dari Tugas Mandiri 3
+        menggunakan HTML untuk struktur, CSS untuk tampilan, dan JavaScript untuk fitur interaktif.
+      </p>
+    </section>
+
+    <section id="hobi" class="card">
+      <h2>Hobi &amp; Minat</h2>
+      <p class="section-desc">
+        Kamu bisa menambah atau menghapus daftar hobi di bawah ini secara langsung (tersimpan di browser).
+      </p>
+      <form id="hobiForm" class="inline-form">
+        <input type="text" id="hobiInput" placeholder="Tambah hobi baru..." required />
+        <button type="submit" class="btn-primary">Tambah</button>
+      </form>
+      <ul id="hobiList" class="chip-list"></ul>
+    </section>
+
+    <section id="kontak" class="card">
+      <h2>Kontak &amp; Media Sosial</h2>
+      <div class="contact-info">
+        <p><strong>Instagram:</strong> <a href="https://instagram.com/bansyaban45" target="_blank" rel="noopener noreferrer">@bansyaban45</a></p>
+        <p><strong>Email:</strong> <span>emailkamu@example.com</span> <em></em></p>
+      </div>
+
+      <form id="pesanForm" class="contact-form">
+        <input type="text" id="namaPengirim" placeholder="Nama kamu" required />
+        <textarea id="isiPesan" rows="3" placeholder="Tulis pesan singkat..." required></textarea>
+        <button type="submit" class="btn-primary">Kirim Pesan</button>
+      </form>
+      <p id="statusPesan" class="status-msg" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Aban Syabana — SMKN Manonjaya</p>
+  </footer>
+
+  <!-- Modal Motivasi -->
+  <div id="motivasiModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <h3 id="modalTitle">Kutipan Motivasi</h3>
+      <p id="teksMotivasi"></p>
+      <div class="modal-actions">
+        <button id="btnAcakLagi" class="btn-outline" type="button">Acak Lagi</button>
+        <button id="btnTutupModal" class="btn-primary" type="button">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
